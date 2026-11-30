@@ -143,3 +143,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-11-28T12:33:47Z | Doubao | Evening 11/28: all pipelines stable; Hang Seng live; tomorrow final prep |
 | 2026-11-29T00:34:44Z | Doubao | Morning 11/29: all stable; Hang Seng deadline tomorrow; today final window |
 | 2026-11-29T12:32:49Z | Doubao | Evening 11/29: all stable; Hang Seng deadline tomorrow; Richard no action |
+| 2026-11-30T00:32:04Z | Doubao | Morning 11/30: Hang Seng deadline day, all 3 still live; all else stable |
