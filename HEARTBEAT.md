@@ -145,3 +145,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-11-29T12:32:49Z | Doubao | Evening 11/29: all stable; Hang Seng deadline tomorrow; Richard no action |
 | 2026-11-30T00:32:04Z | Doubao | Morning 11/30: Hang Seng deadline day, all 3 still live; all else stable |
 | 2026-11-30T12:32:37Z | Doubao | Evening 11/30: Hang Seng deadline evening, all 3 still live, no submission; all else stable |
+| 2026-12-01T00:33:23Z | Doubao | Morning 12/1: Hang Seng 3 roles A-level CLOSED (filled); all else stable; NEW-73 only live grad role |
