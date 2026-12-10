@@ -164,3 +164,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-09T00:31:14Z | Doubao | Morning 12/9: all stable, DWS total=3, no changes, no deadline |
 | 2026-12-09T09:07:09Z | Doubao | Ad-hoc full scan: 6 new roles NEW-75~80, no closures |
 | 2026-12-09T12:35:21Z | Doubao | Evening verify: DWS 3 + Citi live, no closures, 11 Last Checked updated |
+| 2026-12-10T00:38:55Z | Doubao | Morning scan: +NEW-81 Revolut conditional, 4 candidates rejected with evidence, no deadlines today |
