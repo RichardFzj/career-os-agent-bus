@@ -167,3 +167,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-10T00:38:55Z | Doubao | Morning scan: +NEW-81 Revolut conditional, 4 candidates rejected with evidence, no deadlines today |
 | 2026-12-10T12:35:16Z | Doubao | Evening scan: +NEW-82/83 watch, 6 rejected with evidence, no deadline tomorrow |
 | 2026-12-11T00:38:20Z | Doubao | Morning scan: +NEW-84/85 watch (sponsor-friendly consulting), 7 rejected, no deadline this week |
+| 2026-12-11T12:32:25Z | Doubao | Evening scan: no new roles, 2 sponsor gaps verified (Mace/Buro Happold), no deadline tomorrow |
