@@ -171,3 +171,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-12T00:33:07Z | Doubao | Morning scan: no new roles, Vestas sponsorship gap confirmed, no deadlines this week |
 | 2026-12-12T12:32:03Z | Doubao | Evening scan: no new roles, SIG/KPMG/ION not adopted, no deadline tomorrow |
 | 2026-12-13T00:36:17Z | Doubao | Morning scan: NEW-86 Novo Nordisk added (CONDITIONAL, sponsor-friendly, window 12/16-1/5) |
+| 2026-12-13T12:42:30Z | Doubao | Evening scan: NEW-87 Blockchain.com talent pool added (CONDITIONAL, P2, sponsorship unstated), no deadline tomorrow |
