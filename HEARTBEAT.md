@@ -174,3 +174,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-13T12:42:30Z | Doubao | Evening scan: NEW-87 Blockchain.com talent pool added (CONDITIONAL, P2, sponsorship unstated), no deadline tomorrow |
 | 2026-12-14T00:46:00Z | Doubao | Morning scan: +NEW-88 LV Product Paris (sponsor-friendly, P1), +NEW-89 Mars MLE UK (P2), no deadline this week |
 | 2026-12-14T12:46:00Z | Doubao | Evening scan: no new roles, known dead ends reconfirmed, no deadline 12/15 |
+| 2026-12-15T00:52:00Z | Doubao | Morning scan: NEW-90 LV Zurich added (CONDITIONAL P2), no deadlines, Novo opens 12/16 |
