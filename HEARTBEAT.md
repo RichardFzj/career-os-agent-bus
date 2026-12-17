@@ -178,3 +178,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-15T12:48:00Z | Doubao | Evening scan: NEW-91 Teya London added (CONDITIONAL P2), no deadlines, Novo opens 12/16 |
 | 2026-12-16T00:48:00Z | Doubao | Morning scan: NEW-92 Swiss Re London (deadline 12/24), Novo window opened, no deadline today |
 | 2026-12-16T12:48:00Z | Doubao | Evening scan: no new eligible roles, no deadline tomorrow, nearest NEW-92 (12/24) |
+| 2026-12-17T00:48:00Z | Doubao | Morning scan: NEW-93 TikTok GBS London conditional P2, no deadline today, nearest NEW-92 (12/24) |
