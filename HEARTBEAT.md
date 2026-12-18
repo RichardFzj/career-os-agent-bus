@@ -180,3 +180,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-16T12:48:00Z | Doubao | Evening scan: no new eligible roles, no deadline tomorrow, nearest NEW-92 (12/24) |
 | 2026-12-17T00:48:00Z | Doubao | Morning scan: NEW-93 TikTok GBS London conditional P2, no deadline today, nearest NEW-92 (12/24) |
 | 2026-17T12:48:00Z | Doubao | Evening scan: no new eligible roles, no deadline today/tomorrow, nearest NEW-92 (12/24) |
+| 2026-12-18T00:48:00Z | Doubao | Morning scan: NEW-94 LV London (CONDITIONAL P2), no deadline today, nearest NEW-92 (12/24) |
