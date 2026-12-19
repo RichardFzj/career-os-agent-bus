@@ -182,3 +182,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-17T12:48:00Z | Doubao | Evening scan: no new eligible roles, no deadline today/tomorrow, nearest NEW-92 (12/24) |
 | 2026-12-18T00:48:00Z | Doubao | Morning scan: NEW-94 LV London (CONDITIONAL P2), no deadline today, nearest NEW-92 (12/24) |
 | 2026-12-18T12:48:00Z | Doubao | Evening scan: no new eligible roles; Frontier London closed + economics master mismatch; next deadline NEW-92 (12/24) |
+| 2026-12-19T00:48:00Z | Doubao | Morning scan: NEW-95 Statkraft Watch (P2, sponsorship TBC); National Grid dead end; next deadline NEW-92 (12/24) |
