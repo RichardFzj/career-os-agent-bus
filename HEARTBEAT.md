@@ -185,3 +185,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-19T00:48:00Z | Doubao | Morning scan: NEW-95 Statkraft Watch (P2, sponsorship TBC); National Grid dead end; next deadline NEW-92 (12/24) |
 | 2026-12-19T12:48:00Z | Doubao | Evening scan: NEW-96 Samsung Watch (P2, licence active, vacancy not yet posted); next deadline NEW-92 (12/24) |
 | 2026-12-20T00:48:00Z | Doubao | Morning scan: NEW-97 PEAK Wind (P2, deadline 1/15, licence active but sponsorship unconfirmed); this week deadline NEW-92 (12/24) |
+| 2026-12-20T12:48:00Z | Doubao | Evening scan: NEW-98 itsu grocery (P2, licence active, role sponsorship unconfirmed, ATS 403); Mastercard Athens/PA/FTI dead; this week deadline NEW-92 (12/24) |
