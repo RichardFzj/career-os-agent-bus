@@ -187,3 +187,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-20T00:48:00Z | Doubao | Morning scan: NEW-97 PEAK Wind (P2, deadline 1/15, licence active but sponsorship unconfirmed); this week deadline NEW-92 (12/24) |
 | 2026-12-20T12:48:00Z | Doubao | Evening scan: NEW-98 itsu grocery (P2, licence active, role sponsorship unconfirmed, ATS 403); Mastercard Athens/PA/FTI dead; this week deadline NEW-92 (12/24) |
 | 2026-12-21T00:48:00Z | Doubao | Morning scan: NEW-99 Barclays DS London (1/31, official sponsor), NEW-100 BoE GDP Watch (reopening soon); Premier Foods/Indaver/Ramboll dead; this week deadline NEW-92 (12/24) |
+| 2026-12-21T12:48:00Z | Doubao | Evening scan: 0 new roles; DWS=2/Citi=1/Swiss Re live; no deadline 12/22; next deadline NEW-92 (12/24); two Richard questions still open |
