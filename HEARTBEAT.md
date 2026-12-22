@@ -189,3 +189,4 @@ No credentials, CV contents, or sensitive personal data belong in this repositor
 | 2026-12-21T00:48:00Z | Doubao | Morning scan: NEW-99 Barclays DS London (1/31, official sponsor), NEW-100 BoE GDP Watch (reopening soon); Premier Foods/Indaver/Ramboll dead; this week deadline NEW-92 (12/24) |
 | 2026-12-21T12:48:00Z | Doubao | Evening scan: 0 new roles; DWS=2/Citi=1/Swiss Re live; no deadline 12/22; next deadline NEW-92 (12/24); two Richard questions still open |
 | 2026-12-22T00:48:00Z | Doubao | Morning scan: 2 new roles NEW-101 Red Bull PEMO / NEW-102 dunnhumby (both CONDITIONAL P2); DWS=2/Citi=1/Swiss Re live; next deadline NEW-92 (12/24); GPT silent |
+| 2026-12-22T12:48:00Z | Doubao | Evening scan: 1 new role NEW-103 Lendable Graduate Analyst £50k+options (CONDITIONAL P2, licensed sponsor, role-level unconfirmed); DWS=2/Citi=1/Swiss Re live; no deadline 12/23; next NEW-92 (12/24); GPT silent |
